@@ -1,5 +1,4 @@
-# MAV MARKETPLACE - REQUIREMENTS BY SPRINT
-
+# MAV MARKETPLACE
 ## SPRINT 1: PROJECT FOUNDATION (Sept 24 - Nov 11)
 
 | Issue # | Requirement | Description | Status |
