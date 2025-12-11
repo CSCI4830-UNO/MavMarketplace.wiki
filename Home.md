@@ -6,6 +6,12 @@
 | #4 | FR4: Profile Creation | Users can create profiles with required information | Completed |
 | #5 | FR5: Profile Updating | Users can update their profile information | Completed |
 
+
+**Meeting Frequency:** 2 days per week  
+**Meeting Duration:** approx 30 minutes per meeting  
+**Total Sprint Meetings:** 8 meetings  
+**Total Minutes:** approx 240 minutes
+
 ---
 
 ## SPRINT 2: FEATURE DEVELOPMENT & POLISH (Nov 13 - Dec 9)
@@ -17,6 +23,11 @@
 | #13 | FR13: View Listing Details | Users can view listing photos, description, and seller info | Completed |
 | #13 | NFR1: Provide Safe Selling Places on Campus | Safety information and designated meet-up zones | Completed |
 
+
+**Meeting Frequency:** 2 days per week  
+**Meeting Duration:** approx 30 minutes per meeting  
+**Total Sprint Meetings:** 8 meetings  
+**Total Minutes:** approx 230 minutes
 ---
 
 ## OPEN ISSUES
