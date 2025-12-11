@@ -28,6 +28,7 @@
 **Meeting Duration:** approx 30 minutes per meeting  
 **Total Sprint Meetings:** 8 meetings  
 **Total Minutes:** approx 230 minutes
+
 ---
 
 ## OPEN ISSUES
